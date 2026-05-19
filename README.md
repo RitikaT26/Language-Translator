@@ -69,19 +69,6 @@ Frontend-focused implementation with fast and smooth performance.
 
 ---
 
-# 📂 Folder Structure
-
-```bash
-Language-Translator/
-│── index.html
-│── style.css
-│── script.js
-│── assets/
-│── README.md
-```
-
----
-
 # 🧪 Future Enhancements
 
 - 🎤 Voice-to-text translation
